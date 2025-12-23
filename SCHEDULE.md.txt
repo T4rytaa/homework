@@ -1,0 +1,9 @@
+# Project Schedule
+
+| Phase | Scope | Duration | Responsible | Deliverable |
+|------|------|----------|-------------|-------------|
+| Planning | Requirements & architecture | 1 week | Product Owner | Project specs |
+| Design | System & data design | 1 week | Tech Lead | Design documents |
+| Development | Core function implementation | 3 weeks | Engineering | Working features |
+| Testing | QA & validation | 1 week | QA Engineer | Test reports |
+| Deployment | Release & monitoring setup | 1 week | DevOps | Live system |
